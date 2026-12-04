@@ -18,9 +18,9 @@
     const raw = String(sourceUrl || "");
     const id = (raw.match(/itemID=(\d+)/i) || [])[1];
     if (id) {
-      return `https://www.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D${id}&affcode=${AFF}`;
+      return `https://item2.kakobuy.com/item/details?url=https%3A%2F%2Fweidian.com%2Fitem.html%3FitemID%3D${id}&affcode=${AFF}`;
     }
-    return `https://www.kakobuy.com/item/details?url=${encodeURIComponent(raw)}&affcode=${AFF}`;
+    return `https://item2.kakobuy.com/item/details?url=${encodeURIComponent(raw)}&affcode=${AFF}`;
   };
 
   // Site root that works under Live Server parent folder and /shoes or /finds subpaths
