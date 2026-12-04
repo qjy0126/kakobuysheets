@@ -1,5 +1,5 @@
 (() => {
-  const CDN = "https://cdn.jsdelivr.net/gh/qjy0126/kakobuysheetlink@main/";
+  const CDN = "https://kakobuyqcsheets.com/";
   const AFF = "9v88f";
 
   const money = (n) =>
